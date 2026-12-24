@@ -49,7 +49,7 @@
                 },
                 {
                     "slug": "appliance-utility-cleaning",
-                    "name": "Appliance & Utility Cleaning",
+                    "name": "Utility Cleaning",
                     "imageUrl": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/subcategory/appliance-utility-cleaning/2026-07-24-6a6333098a74a.webp"
                 },
                 {
@@ -161,6 +161,11 @@
                     "slug": "battery-inverters",
                     "name": "Battery & Inverters",
                     "imageUrl": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/subcategory/battery-inverters/2026-07-23-6a62561fb3f84.webp"
+                },
+                {
+                    "slug": "stabilizers",
+                    "name": "Stabilizers",
+                    "imageUrl": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/subcategory/stabilizers/2026-09-15-6aa95003c0a5c.webp"
                 },
                 {
                     "slug": "cctv",

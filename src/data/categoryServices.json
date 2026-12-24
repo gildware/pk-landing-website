@@ -1,5 +1,5 @@
 {
-    "exportedAt": "2026-08-28",
+    "exportedAt": "2026-09-10",
     "categories": {
         "carpentry": {
             "marketingSlug": "carpentry",
@@ -280,14 +280,6 @@
                             "slug": "fabric-sofa-cleaning",
                             "shortDescription": "Thorough Fabric sofa cleaning by trusted Panun Kaergar professionals for cleaner spaces, fresher surfaces, and a polished finish.",
                             "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/fabric-sofa-cleaning/2026-07-11-6a52223406dd7.webp",
-                            "avgRating": 0,
-                            "ratingCount": 0
-                        },
-                        {
-                            "name": "Fan cleaning",
-                            "slug": "fan-cleaning",
-                            "shortDescription": "Thorough Fan cleaning by trusted Panun Kaergar professionals for cleaner spaces, fresher surfaces, and a polished finish.",
-                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/fan-cleaning/2026-07-11-6a5222bc0f6dc.webp",
                             "avgRating": 0,
                             "ratingCount": 0
                         },
@@ -779,7 +771,7 @@
             "marketingSlug": "home-appliances",
             "adminSlug": "home-appliance",
             "adminName": "Home Appliances",
-            "serviceCount": 49,
+            "serviceCount": 51,
             "subcategories": [
                 {
                     "slug": "air-conditioners",
@@ -946,6 +938,14 @@
                             "slug": "cctv-repair",
                             "shortDescription": "Professional CCTV repair for no video, poor recording, power faults, and signal issues across cameras and DVR systems.",
                             "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/cctv-repair/2026-07-23-6a62530de50cb.webp",
+                            "avgRating": 0,
+                            "ratingCount": 0
+                        },
+                        {
+                            "name": "Security Door Lock Camera",
+                            "slug": "security-door-lock-camera",
+                            "shortDescription": "Professional Security Door Lock Camera by verified Panun Kaergar technicians for safe setup and clean handover.",
+                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/security-door-lock-camera/2026-09-10-6aa2b52136100.webp",
                             "avgRating": 0,
                             "ratingCount": 0
                         }
@@ -1148,6 +1148,14 @@
                             "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/vacum-cleaner/2026-07-11-6a51536d315b2.webp",
                             "avgRating": 0,
                             "ratingCount": 0
+                        },
+                        {
+                            "name": "Fan cleaning",
+                            "slug": "fan-cleaning",
+                            "shortDescription": "Thorough Fan cleaning by trusted Panun Kaergar professionals for cleaner spaces, fresher surfaces, and a polished finish.",
+                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/fan-cleaning/2026-07-11-6a5222bc0f6dc.webp",
+                            "avgRating": 0,
+                            "ratingCount": 0
                         }
                     ]
                 },
@@ -1222,6 +1230,20 @@
                             "slug": "ro-service",
                             "shortDescription": "RO service with filter-stage checks, housing cleaning, flushing, and water-output testing for healthier routine performance.",
                             "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/ro-service/2026-07-23-6a6254d4de7ac.webp",
+                            "avgRating": 0,
+                            "ratingCount": 0
+                        }
+                    ]
+                },
+                {
+                    "slug": "stabilizers",
+                    "name": "Stabilizers",
+                    "services": [
+                        {
+                            "name": "Stabilizer Repair",
+                            "slug": "stabilizer-repair",
+                            "shortDescription": "Trusted Stabilizer Repair by verified Panun Kaergar technicians for careful diagnosis and tested repair.",
+                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/stabilizer-repair/2026-09-15-6aa9500bbbb9d.webp",
                             "avgRating": 0,
                             "ratingCount": 0
                         }
@@ -1405,7 +1427,7 @@
                             "name": "Men's Hair Cut",
                             "slug": "mens-hair-cut",
                             "shortDescription": "Professional Men's Hair Cut by trained Panun Kaergar stylists for polished grooming, clean technique, and confident results.",
-                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/mens-hair-cut/2026-07-11-6a517e832f4c5.webp",
+                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/mens-hair-cut/2026-07-24-6a627f04d60ff.webp",
                             "avgRating": 0,
                             "ratingCount": 0
                         },
@@ -1413,7 +1435,7 @@
                             "name": "Men's Hair Treatment",
                             "slug": "mens-hair-treatment",
                             "shortDescription": "Professional Men's Hair Treatment by trained Panun Kaergar stylists for polished grooming, clean technique, and confident results.",
-                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/mens-hair-treatment/2026-07-11-6a517e87e0eb0.webp",
+                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/mens-hair-treatment/2026-07-24-6a627f2e4e283.webp",
                             "avgRating": 0,
                             "ratingCount": 0
                         },
@@ -1475,7 +1497,7 @@
                             "name": "Men's  Waxing Services",
                             "slug": "mens-waxing",
                             "shortDescription": "Professional Men's Waxing Services by trained Panun Kaergar stylists for polished grooming, clean technique, and confident results.",
-                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/mens-waxing/2026-07-11-6a517e9ac0b08.webp",
+                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/mens-waxing/2026-07-24-6a627f748e8fb.webp",
                             "avgRating": 0,
                             "ratingCount": 0
                         },
@@ -1483,7 +1505,7 @@
                             "name": "Men's Facial & Cleanup",
                             "slug": "mens-facial-cleanup",
                             "shortDescription": "Professional Men's Facial & Cleanup by trained Panun Kaergar stylists for polished grooming, clean technique, and confident results.",
-                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/mens-facial-cleanup/2026-07-11-6a517e9187c45.webp",
+                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/mens-facial-cleanup/2026-07-24-6a627f8a9f18d.webp",
                             "avgRating": 0,
                             "ratingCount": 0
                         },
@@ -1499,7 +1521,7 @@
                             "name": "Men's Pedicure",
                             "slug": "mens-pedicure",
                             "shortDescription": "Professional Brightening lemon express pedicure by trained Panun Kaergar stylists for polished grooming, clean technique, and confident results.",
-                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/brightening-lemon-express-pedicure/2026-07-11-6a52304d35246.webp",
+                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/mens-pedicure/2026-07-24-6a627fa7c7dfd.webp",
                             "avgRating": 0,
                             "ratingCount": 0
                         },
@@ -1539,7 +1561,7 @@
                             "name": "Men's Nail cut & file",
                             "slug": "mens-nail-cut-file",
                             "shortDescription": "Professional Nail cut & file by trained Panun Kaergar stylists for polished grooming, clean technique, and confident results.",
-                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/nail-cut-file-hands/2026-07-11-6a5235a3327b9.webp",
+                            "image": "https://pub-d94f3aebce9d4036815a281f00dd51b3.r2.dev/prod/service/mens-nail-cut-file/2026-07-24-6a627fbdf047b.webp",
                             "avgRating": 0,
                             "ratingCount": 0
                         }

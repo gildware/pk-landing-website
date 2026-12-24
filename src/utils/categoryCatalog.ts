@@ -84,6 +84,7 @@ export const categorySubcategories: Record<string, SubCategoryPill[]> = {
   'home-appliances': [
     sub('air-conditioners', 'Air Conditioners', 'air-conditioners/2026-07-08-6a4e25915f04e.webp'),
     sub('battery-inverters', 'Battery & Inverters', 'battery-inverters/2026-07-08-6a4e259af2536.webp'),
+    sub('stabilizers', 'Stabilizers', 'stabilizers/2026-09-15-6aa95003c0a5c.webp'),
     sub('cctv', 'CCTV', 'cctv/2026-07-08-6a4e25a47c2de.webp'),
     sub('geysers', 'Geysers', 'geysers/2026-07-08-6a4e25ae60556.webp'),
     sub('led-smart-tv', 'LED / Smart TV', 'led-smart-tv/2026-07-08-6a4e25b843be1.webp'),
@@ -276,10 +277,10 @@ export const categoryCatalog: Record<string, CategoryVisual> = {
     label: 'Home appliances',
     heading: 'Appliance not working?',
     blurb:
-      'Book repair for AC, fridge, washing machine, TV, geyser, and more. Share the brand and issue so we match the right technician, then pick a time that works for you.',
+      'Book repair for AC, fridge, washing machine, TV, geyser, stabilizer, and more. Share the brand and issue so we match the right technician, then pick a time that works for you.',
     title: 'AC, fridge, wash & more',
     meta: 'Brand-aware technicians',
-    prompt: 'AC, fridge, washing machine, TV, and geyser repair by verified techs.',
+    prompt: 'AC, fridge, washing machine, TV, geyser, and stabilizer repair by verified techs.',
     icon: '/images/categories/icons/home-appliances.webp',
     soft: '#e2e8f0',
     mid: '#94a3b8',
