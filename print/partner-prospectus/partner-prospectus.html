@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Panun Kaergar — Partner Prospectus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:ital,opsz,wght@1,144,700&family=Noto+Nastaliq+Urdu:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #121228;
+      --navy-mid: #202048;
+      --navy-deep: #0d0d1e;
+      --gold: #e8b818;
+      --gold-dark: #c49a10;
+      --paper: #f7f5ef;
+      --ink: #161632;
+      --muted: #4d4d6d;
+      --line: #d8d6cc;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: #5c5c6a; }
+    body {
+      font-family: Figtree, system-ui, sans-serif;
+      color: var(--ink);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .sheet {
+      width: 210mm;
+      height: 297mm;
+      margin: 8mm auto;
+      background: var(--white);
+      overflow: hidden;
+      position: relative;
+      page-break-after: always;
+      break-after: page;
+    }
+    .sheet:last-child { page-break-after: auto; }
+
+    @page { size: A4; margin: 0; }
+    @media print {
+      html, body { background: none; }
+      .sheet { margin: 0; box-shadow: none; }
+    }
+
+    .kicker {
+      font-size: 9.5pt;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    .gold { color: var(--gold); }
+    .muted { color: var(--muted); }
+
+    /* —— Company introduction cover (angular flyer) —— */
+    .intro-cover {
+      background: #1a1a38;
+      color: var(--white);
+      position: relative;
+    }
+    .intro-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 70% 20%;
+    }
+    .intro-tint {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(18,18,40,.55) 0%, rgba(18,18,40,.72) 48%, rgba(32,32,72,.78) 100%);
+    }
+    .svc-blade {
+      position: absolute;
+      z-index: 4;
+      left: 0;
+      top: 0;
+      width: 90mm;
+      height: 118mm;
+      background: var(--gold);
+      color: var(--navy);
+      clip-path: polygon(0 0, 100% 0, 62% 100%, 0 100%);
+      padding: 14mm 24mm 12mm 12mm;
+    }
+    .svc-blade h2 {
+      font-size: 11pt;
+      font-weight: 800;
+      margin-bottom: 4mm;
+    }
+    .svc-blade ul { list-style: none; }
+    .svc-blade li {
+      font-size: 10pt;
+      font-weight: 700;
+      line-height: 1.7;
+      padding-left: 4.5mm;
+      position: relative;
+    }
+    .svc-blade li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--navy);
+      font-weight: 800;
+    }
+    .white-slash {
+      position: absolute;
+      z-index: 3;
+      left: 0;
+      top: 86mm;
+      width: 112mm;
+      height: 86mm;
+      background: #fff;
+      clip-path: polygon(0 18%, 80% 0, 46% 100%, 0 100%);
+    }
+    .offer-card {
+      position: absolute;
+      z-index: 6;
+      left: 11mm;
+      top: 132mm;
+      width: 48mm;
+      background: #fff;
+      border: 2.5px solid var(--navy);
+      color: var(--navy);
+      text-align: center;
+      padding: 4mm 3mm 3.5mm;
+    }
+    .offer-card small {
+      display: block;
+      font-size: 8pt;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .offer-card b {
+      display: block;
+      margin-top: 1mm;
+      font-size: 13pt;
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+    .hero-copy {
+      position: absolute;
+      z-index: 5;
+      right: 12mm;
+      top: 14mm;
+      width: 118mm;
+      text-align: right;
+    }
+    .hero-copy .brand {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-bottom: 10mm;
+    }
+    .hero-copy .brand img {
+      height: 22px;
+      filter: brightness(0) invert(1);
+    }
+    .hero-copy h1 {
+      font-size: 26pt;
+      font-weight: 800;
+      line-height: .92;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+    }
+    .hero-copy h1 .accent { color: var(--gold); }
+    .hero-copy .lede {
+      margin: 6mm 0 0 auto;
+      max-width: 98mm;
+      font-size: 10.5pt;
+      line-height: 1.4;
+      color: rgba(255,255,255,.9);
+    }
+    .book-pill {
+      display: inline-block;
+      margin-top: 8mm;
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 10pt;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 3.2mm 8mm;
+      border-radius: 999px;
+    }
+    .house-cut {
+      position: absolute;
+      z-index: 4;
+      left: 0;
+      bottom: 0;
+      width: 138mm;
+      height: 132mm;
+      margin: 0;
+      clip-path: polygon(50% 4%, 100% 30%, 100% 100%, 0 100%, 0 30%);
+      overflow: hidden;
+      background: #ccc;
+    }
+    .house-cut img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 35%;
+      display: block;
+    }
+    .contact-blade {
+      position: absolute;
+      z-index: 6;
+      right: 0;
+      bottom: 0;
+      width: 108mm;
+      height: 56mm;
+      background: var(--gold);
+      color: var(--navy);
+      clip-path: polygon(16% 0, 100% 0, 100% 100%, 0 100%);
+      padding: 12mm 12mm 10mm 24mm;
+    }
+    .contact-blade h3 {
+      font-size: 13pt;
+      font-weight: 800;
+      margin-bottom: 3mm;
+    }
+    .contact-blade p {
+      font-size: 11pt;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+    .contact-blade .pg {
+      margin-top: 3mm;
+      font-size: 8pt;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      opacity: .7;
+    }
+
+    /* —— Company flyer (collage page) —— */
+    .flyer {
+      background:
+        radial-gradient(circle at 18% 62%, rgba(232,184,24,.16) 0 22mm, transparent 23mm),
+        radial-gradient(circle at 88% 28%, rgba(32,32,72,.08) 0 28mm, transparent 29mm),
+        linear-gradient(160deg, #fbf8f1 0%, #f3efe4 48%, #efe9d8 100%);
+      color: var(--navy);
+    }
+    .flyer-top {
+      padding: 14mm 16mm 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10mm;
+    }
+    .flyer-top h1 {
+      font-family: Figtree, sans-serif;
+      font-weight: 800;
+      font-size: 38pt;
+      line-height: .92;
+      letter-spacing: -0.035em;
+      color: var(--navy-mid);
+      max-width: 138mm;
+    }
+    .flyer-top h1 span { color: var(--gold-dark); }
+    .flyer-badge {
+      width: 34mm;
+      min-height: 40mm;
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 0 0 0 22mm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5mm 3mm;
+      flex-shrink: 0;
+    }
+    .flyer-badge img {
+      height: 26px;
+      filter: brightness(0) invert(1);
+    }
+    .flyer-stage {
+      position: relative;
+      height: 178mm;
+      margin-top: 2mm;
+    }
+    .disc {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(232,184,24,.18);
+    }
+    .disc.d1 { width: 42mm; height: 42mm; left: 18mm; top: 8mm; }
+    .disc.d2 { width: 28mm; height: 28mm; left: 58mm; top: 118mm; background: rgba(32,32,72,.1); }
+    .disc.d3 { width: 22mm; height: 22mm; right: 18mm; top: 6mm; background: rgba(232,184,24,.28); }
+    .bubble {
+      position: absolute;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3.5px solid #fff;
+      box-shadow: 0 10px 24px rgba(18,18,40,.16);
+      background: #ccc;
+    }
+    .bubble img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .bubble.b-main {
+      width: 92mm;
+      height: 92mm;
+      left: 22mm;
+      top: 38mm;
+    }
+    .bubble.b-main img { object-position: 55% 20%; }
+    .bubble.b-a {
+      width: 42mm;
+      height: 42mm;
+      left: 8mm;
+      top: 12mm;
+    }
+    .bubble.b-a img { object-position: 50% 30%; }
+    .bubble.b-b {
+      width: 46mm;
+      height: 46mm;
+      left: 98mm;
+      top: 18mm;
+    }
+    .bubble.b-b img { object-position: 60% 25%; }
+    .bubble.b-c {
+      width: 36mm;
+      height: 36mm;
+      left: 12mm;
+      top: 122mm;
+    }
+    .bubble.b-c img { object-position: 50% 40%; }
+    .flyer-hero {
+      position: absolute;
+      right: 0;
+      top: 22mm;
+      width: 88mm;
+      height: 132mm;
+      object-fit: cover;
+      object-position: 70% 12%;
+      border-radius: 10mm 0 0 10mm;
+      border: 4px solid #fff;
+      border-right: 0;
+    }
+    .flyer-blurb {
+      position: absolute;
+      right: 14mm;
+      bottom: 8mm;
+      width: 78mm;
+      font-size: 11pt;
+      line-height: 1.4;
+      color: var(--navy-mid);
+      font-weight: 600;
+    }
+    .chinar {
+      position: absolute;
+      width: 16mm;
+      height: 16mm;
+      opacity: .55;
+    }
+    .flyer-foot {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 28mm;
+      padding: 0 16mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8mm;
+      background: linear-gradient(180deg, transparent, rgba(232,184,24,.12));
+      border-top: 1px solid rgba(18,18,40,.08);
+    }
+    .flyer-contact {
+      display: flex;
+      gap: 10mm;
+    }
+    .flyer-contact div { font-size: 8.5pt; line-height: 1.35; color: var(--muted); }
+    .flyer-contact strong {
+      display: block;
+      color: var(--navy);
+      font-size: 9.5pt;
+      font-weight: 800;
+    }
+    .flyer-cta {
+      font-size: 11pt;
+      font-weight: 800;
+      color: var(--navy-mid);
+      text-align: right;
+    }
+    .flyer-cta small {
+      display: block;
+      margin-top: 1mm;
+      font-size: 8pt;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+    }
+
+    /* —— Partner cover —— */
+    .cover {
+      background: var(--navy);
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+    }
+    .cover-top {
+      padding: 14mm 16mm 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    .logo-lockup { display: flex; align-items: center; gap: 10px; }
+    .logo-lockup img { height: 28px; width: auto; filter: brightness(0) invert(1); }
+    .doc-meta { text-align: right; font-size: 8.5pt; color: rgba(255,255,255,.72); line-height: 1.45; }
+    .doc-meta strong { display: block; color: var(--gold); font-size: 9pt; letter-spacing: 0.14em; text-transform: uppercase; }
+
+    .cover-hero { padding: 16mm 16mm 0; }
+    .cover-hero h1 {
+      font-size: 32pt;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      max-width: 160mm;
+    }
+    .cover-hero .lede {
+      margin-top: 6mm;
+      font-size: 12.5pt;
+      line-height: 1.42;
+      color: rgba(255,255,255,.86);
+      max-width: 148mm;
+    }
+    .pills { margin-top: 7mm; display: flex; gap: 8px; flex-wrap: wrap; }
+    .pill {
+      border: 1px solid rgba(255,255,255,.28);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 9pt;
+      font-weight: 600;
+      color: rgba(255,255,255,.9);
+    }
+
+    .cover-mid {
+      margin: 12mm 16mm 0;
+      display: grid;
+      grid-template-columns: 1fr 38mm;
+      gap: 8mm;
+      align-items: stretch;
+    }
+    .cover-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+    }
+    .cover-stat {
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 10px;
+      padding: 6mm 5mm;
+    }
+    .cover-stat h3 { font-size: 10.5pt; font-weight: 800; margin-bottom: 2.5mm; }
+    .cover-stat p { font-size: 8.8pt; line-height: 1.4; color: rgba(255,255,255,.72); }
+    .qr-card {
+      background: var(--white);
+      border-radius: 10px;
+      padding: 4mm 3.5mm 3.5mm;
+      text-align: center;
+      color: var(--navy);
+    }
+    .qr-card img { width: 30mm; height: 30mm; display: block; margin: 0 auto 2mm; }
+    .qr-card strong { display: block; font-size: 8pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+    .qr-card span { display: block; font-size: 7.5pt; color: var(--muted); margin-top: 1mm; line-height: 1.3; }
+
+    .trades {
+      margin: 7mm 16mm 0;
+      padding: 5mm 6mm;
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 10px;
+      color: rgba(255,255,255,.82);
+      font-size: 9pt;
+      line-height: 1.45;
+    }
+    .trades strong { color: var(--gold); font-size: 8pt; letter-spacing: 0.14em; text-transform: uppercase; display: block; margin-bottom: 2mm; }
+
+    .cover-foot {
+      margin-top: auto;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 7mm 16mm;
+      display: grid;
+      grid-template-columns: 1.15fr 1.05fr 0.9fr;
+      gap: 6mm;
+      align-items: center;
+    }
+    .cover-foot .label { font-size: 7.5pt; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
+    .cover-foot .val { font-size: 10.5pt; font-weight: 700; margin-top: 1.5mm; white-space: nowrap; }
+    .cover-foot .val small { display: block; font-size: 8pt; font-weight: 500; margin-top: 1mm; white-space: normal; }
+
+    /* —— Inner pages —— */
+    .inner { background: var(--paper); display: grid; grid-template-rows: auto 1fr auto; height: 100%; }
+    .inner-bar {
+      background: var(--navy);
+      color: var(--white);
+      padding: 7mm 16mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .inner-bar img { height: 22px; filter: brightness(0) invert(1); }
+    .inner-bar span { font-size: 9pt; color: rgba(255,255,255,.7); font-weight: 600; }
+    .inner-body { padding: 8mm 16mm 4mm; min-height: 0; overflow: hidden; }
+    .inner-foot {
+      padding: 4mm 16mm 6mm;
+      display: flex;
+      justify-content: space-between;
+      gap: 8mm;
+      align-items: flex-end;
+      font-size: 8pt;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      background: var(--white);
+    }
+    .legal-foot span:first-child { max-width: 155mm; line-height: 1.35; font-size: 7.2pt; }
+
+    h2.sec {
+      font-size: 18pt;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 1mm 0 2mm;
+    }
+    .intro { font-size: 10.5pt; line-height: 1.45; color: var(--muted); max-width: 170mm; margin-bottom: 6mm; }
+
+    .reasons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.5mm;
+    }
+    .reason {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 4.5mm 5mm 4.5mm 5.5mm;
+      border-left: 3.5px solid var(--gold);
+    }
+    .reason h3 { font-size: 10.5pt; font-weight: 800; margin-bottom: 1.5mm; }
+    .reason p { font-size: 8.8pt; line-height: 1.4; color: var(--muted); }
+
+    .flow-wrap { margin-top: 8mm; }
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 2.5mm;
+    }
+    .flow-step {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 8px;
+      padding: 5mm 3.5mm 4.5mm;
+      min-height: 42mm;
+    }
+    .flow-step.you { background: var(--gold); color: var(--navy); }
+    .flow-n {
+      font-size: 8pt;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      opacity: .55;
+      margin-bottom: 3mm;
+    }
+    .flow-step.you .flow-n { opacity: .7; }
+    .who-tag {
+      display: inline-block;
+      font-size: 7.5pt;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: rgba(255,255,255,.12);
+      padding: 1px 7px;
+      border-radius: 999px;
+      margin-bottom: 2.5mm;
+    }
+    .flow-step.you .who-tag { background: var(--navy); color: var(--white); }
+    .flow-step h3 { font-size: 10pt; font-weight: 800; line-height: 1.2; margin-bottom: 2mm; }
+    .flow-step p { font-size: 8pt; line-height: 1.35; opacity: .8; }
+    .flow-step.you p { opacity: .85; }
+
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5mm;
+      margin-top: 2mm;
+    }
+    .panel {
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .panel ul { flex: 1; }
+    .panel-h {
+      padding: 5mm 6mm 4mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .panel-h h3 { font-size: 13pt; font-weight: 800; }
+    .panel-h span { font-size: 8pt; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+    .panel ul { list-style: none; padding: 0 5mm 5mm; display: grid; gap: 2.2mm; }
+    .panel li {
+      font-size: 9.5pt;
+      font-weight: 600;
+      padding: 2.6mm 3.5mm;
+      border-radius: 6px;
+      line-height: 1.3;
+    }
+    .we { background: var(--navy); color: var(--white); }
+    .we .panel-h span { color: var(--gold); }
+    .we li { background: rgba(255,255,255,.1); }
+    .youp { background: var(--gold); color: var(--navy); }
+    .youp .panel-h span { color: var(--navy); opacity: .7; }
+    .youp li { background: rgba(18,18,40,.08); }
+
+    .join {
+      margin-top: 7mm;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 3mm;
+    }
+    .join-step {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 4.5mm 4mm;
+    }
+    .join-n {
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--white);
+      font-size: 9pt;
+      font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 3mm;
+    }
+    .join-step h3 { font-size: 10pt; font-weight: 800; margin-bottom: 1.5mm; }
+    .join-step p { font-size: 8pt; line-height: 1.4; color: var(--muted); }
+
+    .faq {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3mm 6mm;
+    }
+    .faq article {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 3.6mm 4.5mm;
+    }
+    .faq h3 { font-size: 9.8pt; font-weight: 800; margin-bottom: 1.8mm; line-height: 1.3; }
+    .faq p { font-size: 8.4pt; line-height: 1.42; color: var(--muted); }
+
+    .apply-row {
+      margin-top: 4.5mm;
+      display: grid;
+      grid-template-columns: 1.2fr 0.95fr;
+      gap: 5mm;
+    }
+    .apply-box {
+      display: grid;
+      grid-template-columns: 1fr 32mm;
+      gap: 4mm;
+      align-items: center;
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 10px;
+      padding: 5mm 5.5mm;
+    }
+    .apply-box h3 { font-size: 12pt; font-weight: 800; margin: 1mm 0 2mm; }
+    .apply-box ol { margin-left: 4.5mm; font-size: 8.8pt; line-height: 1.45; }
+    .apply-box ol li { margin-bottom: 1mm; }
+    .apply-box .qr {
+      background: var(--white);
+      border-radius: 8px;
+      padding: 2.5mm;
+      text-align: center;
+    }
+    .apply-box .qr img { width: 24mm; height: 24mm; display: block; margin: 0 auto; }
+    .apply-box .qr span { display: block; font-size: 6.5pt; color: var(--navy); font-weight: 800; margin-top: 1mm; letter-spacing: 0.06em; text-transform: uppercase; }
+    .contact-box {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 6mm 6.5mm;
+    }
+    .contact-box h3 { font-size: 12pt; font-weight: 800; margin-bottom: 3mm; }
+    .contact-box p { font-size: 9pt; line-height: 1.42; margin-bottom: 1.6mm; }
+    .contact-box a { color: var(--navy-mid); font-weight: 700; text-decoration: none; }
+    .legal {
+      margin-top: 3.5mm;
+      font-size: 7.2pt;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1 — Company introduction -->
+  <section class="sheet intro-cover">
+    <img class="intro-bg" src="assets/about-hero-main.jpg" alt="" />
+    <div class="intro-tint" aria-hidden="true"></div>
+
+    <aside class="svc-blade">
+      <h2>Our services:</h2>
+      <ul>
+        <li>Plumbing &amp; electrical</li>
+        <li>Cleaning &amp; painting</li>
+        <li>Carpentry &amp; masonry</li>
+        <li>Appliances &amp; AC</li>
+        <li>Pest control &amp; garden</li>
+      </ul>
+    </aside>
+    <div class="white-slash" aria-hidden="true"></div>
+    <div class="offer-card">
+      <small>You hire</small>
+      <b>the company</b>
+    </div>
+
+    <div class="hero-copy">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Panun Kaergar" />
+      </div>
+      <h1>Professional<br /><span class="accent">home services</span><br />for Kashmir</h1>
+      <p class="lede">Kashmir ka apna home service. You hire Panun Kaergar — we book the visit, send the team, take payment, and stay accountable.</p>
+      <span class="book-pill">Book now</span>
+    </div>
+
+    <figure class="house-cut">
+      <img src="assets/about-hero-home.jpg" alt="Panun Kaergar professional in a Kashmir home" />
+    </figure>
+
+    <aside class="contact-blade">
+      <h3>Contact us:</h3>
+      <p>+91 8899 181 555<br />panunkaergar.com</p>
+      <div class="pg">01 / 06</div>
+    </aside>
+  </section>
+
+  <!-- PAGE 2 — Company flyer -->
+  <section class="sheet flyer">
+    <div class="flyer-top">
+      <h1>Home services<br />for <span>Kashmir</span></h1>
+      <div class="flyer-badge">
+        <img src="assets/logo.png" alt="Panun Kaergar" />
+      </div>
+    </div>
+
+    <div class="flyer-stage">
+      <div class="disc d1"></div>
+      <div class="disc d2"></div>
+      <div class="disc d3"></div>
+      <svg class="chinar" style="left:6mm;top:96mm" viewBox="0 0 64 64" aria-hidden="true"><path fill="#e8b818" d="M32 60 V28 M32 28 C18 28 14 12 32 8 C50 12 46 28 32 28 M20 36 C10 40 8 50 20 54 M44 36 C54 40 56 50 44 54"/></svg>
+      <svg class="chinar" style="right:96mm;top:8mm" viewBox="0 0 64 64" aria-hidden="true"><path fill="#c49a10" d="M32 58 V26 M32 26 C20 26 16 12 32 8 C48 12 44 26 32 26"/></svg>
+
+      <figure class="bubble b-a"><img src="assets/about-hero-home.jpg" alt="" /></figure>
+      <figure class="bubble b-main"><img src="assets/about-hero-garden.jpg" alt="" /></figure>
+      <figure class="bubble b-b"><img src="assets/about-hero-main.jpg" alt="" /></figure>
+      <figure class="bubble b-c"><img src="assets/kashmir-house-in-hands.png" alt="" /></figure>
+      <img class="flyer-hero" src="assets/about-hero-main.jpg" alt="Panun Kaergar service professional" />
+      <p class="flyer-blurb">One company for the house — plumbing, electrical, cleaning, and every other visit. You hire Panun Kaergar. We send the team.</p>
+    </div>
+
+    <div class="flyer-foot">
+      <div class="flyer-contact">
+        <div><strong>Phone / WhatsApp</strong>+91 8899 181 555</div>
+        <div><strong>Website</strong>panunkaergar.com</div>
+      </div>
+      <div class="flyer-cta">Book with us today<small>02 / 06</small></div>
+    </div>
+  </section>
+
+  <!-- PAGE 3 — Partner cover -->
+  <section class="sheet cover">
+    <div class="cover-top">
+      <div class="logo-lockup">
+        <img src="assets/logo.png" alt="Panun Kaergar" />
+      </div>
+      <div class="doc-meta">
+        <strong>Partner prospectus</strong>
+        For service professionals in Kashmir<br />
+        Offline briefing · Not an employment offer
+      </div>
+    </div>
+
+    <div class="cover-hero">
+      <p class="kicker gold">Join the Panun Kaergar network</p>
+      <h1 style="margin-top: 6mm;">You do the work.<br />We handle the rest.</h1>
+      <p class="lede">
+        Panun Kaergar is Kashmir’s home-services company. We bring the customer and run booking,
+        pricing, coordination, payment, and support. You join as an independent service partner
+        and fulfill the visit to our standards.
+      </p>
+      <div class="pills">
+        <span class="pill">Free to apply</span>
+        <span class="pill">Independent partner — not an employee</span>
+        <span class="pill">Payout shown before you accept</span>
+        <span class="pill">Srinagar and across Kashmir</span>
+      </div>
+    </div>
+
+    <div class="cover-mid">
+      <div class="cover-grid">
+        <div class="cover-stat">
+          <h3>Who this is for</h3>
+          <p>Skilled individuals, service businesses, and specialist teams who can serve areas in Kashmir with their own tools.</p>
+        </div>
+        <div class="cover-stat">
+          <h3>What we need</h3>
+          <p>Plumbing, electrical, carpentry, masonry, painting, cleaning, appliances, salon, pest control, and related trades.</p>
+        </div>
+        <div class="cover-stat">
+          <h3>How you apply</h3>
+          <p>Website form, Partner app, call, or WhatsApp. Our team reviews and contacts you. No listing fee.</p>
+        </div>
+      </div>
+      <div class="qr-card">
+        <img src="assets/apply-qr.png" alt="QR code to apply as a partner" />
+        <strong>Scan to apply</strong>
+        <span>become-a-partner</span>
+      </div>
+    </div>
+
+    <div class="trades">
+      <strong>Trades we onboard</strong>
+      Plumbing · Electrical · Carpentry · Masonry · Painting · Aluminium &amp; steel · Appliance repair · Professional cleaning · Laundry · Pest control · Salon · Gardening · Pet grooming · Vehicle care · Interior decor
+    </div>
+
+    <div class="cover-foot">
+      <div>
+        <div class="label">Apply online</div>
+        <div class="val">panunkaergar.com/become-a-partner<small>No application or listing fee</small></div>
+      </div>
+      <div>
+        <div class="label">Call / WhatsApp</div>
+        <div class="val">+91 8899 181 555<small>59, Main Road, Jawahar Nagar, Srinagar</small></div>
+      </div>
+      <div>
+        <div class="label">Partner app</div>
+        <div class="val">Android and iOS<small>Jobs, status, settlements</small></div>
+      </div>
+      <div class="pg" style="position:absolute;right:16mm;bottom:2.2mm;font-size:9pt;font-weight:800;">3 / 6</div>
+    </div>
+  </section>
+
+  <!-- PAGE 3 -->
+  <section class="sheet inner">
+    <header class="inner-bar">
+      <img src="assets/logo.png" alt="" />
+      <span>Partner prospectus · Why join · How work runs</span>
+    </header>
+    <div class="inner-body">
+      <p class="kicker" style="color: var(--navy-mid);">01 — The offer</p>
+      <h2 class="sec">Why partners join Panun Kaergar</h2>
+      <p class="intro">You keep the craft. We run the customer business around the job — so you spend less time chasing the next house.</p>
+
+      <div class="reasons">
+        <article class="reason">
+          <h3>Customer jobs without the chasing</h3>
+          <p>We generate service requests and allocate relevant work to your categories and areas. You do not need to advertise Panun Kaergar jobs yourself.</p>
+        </article>
+        <article class="reason">
+          <h3>Focus on the visit</h3>
+          <p>Booking, scheduling, customer questions, and payment sit with our team. You arrive, do the work, and update the job in the Partner app.</p>
+        </article>
+        <article class="reason">
+          <h3>Clear payout, settled by us</h3>
+          <p>You see the applicable partner payout before you take a job. We set the household price — no doorstep negotiation — and settle on the current daily and weekly terms.</p>
+        </article>
+        <article class="reason">
+          <h3>Support if something goes wrong</h3>
+          <p>If a customer complains or a visit needs follow-up, they contact Panun Kaergar. We coordinate the next step under company policy.</p>
+        </article>
+        <article class="reason">
+          <h3>Independent partner, not an employee</h3>
+          <p>You are not on a salary. You remain a professional partner or vendor. Full-time availability is not required; accepted jobs must be completed.</p>
+        </article>
+        <article class="reason">
+          <h3>One app for jobs and settlement</h3>
+          <p>Accept work, update status, and track payouts in the Partner app instead of juggling private chats about Panun Kaergar jobs.</p>
+        </article>
+      </div>
+
+      <div class="flow-wrap">
+        <p class="kicker" style="color: var(--navy-mid);">02 — Operating model</p>
+        <h2 class="sec">From request to payout</h2>
+        <p class="intro" style="margin-bottom: 5mm;">Gold step is yours. Navy steps are ours.</p>
+        <div class="flow">
+          <article class="flow-step">
+            <div class="flow-n">01</div>
+            <span class="who-tag">We</span>
+            <h3>We bring the customer</h3>
+            <p>Panun Kaergar generates and manages the service request.</p>
+          </article>
+          <article class="flow-step">
+            <div class="flow-n">02</div>
+            <span class="who-tag">We</span>
+            <h3>We book and allocate</h3>
+            <p>Pricing, slot, and assignment are handled by operations.</p>
+          </article>
+          <article class="flow-step you">
+            <div class="flow-n">03</div>
+            <span class="who-tag">You</span>
+            <h3>You fulfill the service</h3>
+            <p>Arrive on time and complete the visit to our standards.</p>
+          </article>
+          <article class="flow-step">
+            <div class="flow-n">04</div>
+            <span class="who-tag">We</span>
+            <h3>We support the job</h3>
+            <p>Customer communication, payment, and issue handling stay with us.</p>
+          </article>
+          <article class="flow-step">
+            <div class="flow-n">05</div>
+            <span class="who-tag">We</span>
+            <h3>We settle payout</h3>
+            <p>Agreed earnings are settled on the applicable commercial terms.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+    <footer class="inner-foot">
+      <span>Panun Kaergar Private Limited · Srinagar</span>
+      <span>4 / 6</span>
+    </footer>
+  </section>
+
+  <!-- PAGE 4 -->
+  <section class="sheet inner">
+    <header class="inner-bar">
+      <img src="assets/logo.png" alt="" />
+      <span>Partner prospectus · Roles · How to join</span>
+    </header>
+    <div class="inner-body">
+      <p class="kicker" style="color: var(--navy-mid);">03 — Split of work</p>
+      <h2 class="sec">Who handles what</h2>
+      <p class="intro">Panun Kaergar owns the customer relationship. You own the work on site. There is no private price deal with the household.</p>
+
+      <div class="split">
+        <div class="panel we">
+          <div class="panel-h">
+            <h3>Panun Kaergar handles</h3>
+            <span>We</span>
+          </div>
+          <ul>
+            <li>Customer acquisition</li>
+            <li>Booking and scheduling</li>
+            <li>Customer-facing price</li>
+            <li>Customer communication</li>
+            <li>Job coordination and allocation</li>
+            <li>Payment collection</li>
+            <li>Support, feedback, and quality</li>
+            <li>Issue coordination after the visit</li>
+          </ul>
+        </div>
+        <div class="panel youp">
+          <div class="panel-h">
+            <h3>You handle</h3>
+            <span>You</span>
+          </div>
+          <ul>
+            <li>Accept assigned jobs you can complete</li>
+            <li>Arrive on time, with the right tools</li>
+            <li>Perform the service to our standards</li>
+            <li>Professional conduct in the home</li>
+            <li>Update job status in the Partner app</li>
+            <li>Report issues promptly — do not disappear</li>
+            <li>Complete accepted work properly</li>
+            <li>Do not collect a side payment at the door</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="kicker" style="color: var(--navy-mid); margin-top: 7mm;">04 — Onboarding</p>
+      <h2 class="sec">How to join</h2>
+      <div class="join">
+        <article class="join-step">
+          <div class="join-n">1</div>
+          <h3>Apply</h3>
+          <p>Share your name, trade, areas, experience, and a short description — form, app, call, or WhatsApp.</p>
+        </article>
+        <article class="join-step">
+          <div class="join-n">2</div>
+          <h3>Get verified</h3>
+          <p>We review identity and trade details and may call or WhatsApp if anything needs clarifying.</p>
+        </article>
+        <article class="join-step">
+          <div class="join-n">3</div>
+          <h3>Get onboarded</h3>
+          <p>You learn how jobs are assigned, visit standards, app updates, and how payouts are settled.</p>
+        </article>
+        <article class="join-step">
+          <div class="join-n">4</div>
+          <h3>Get activated</h3>
+          <p>Your partner profile is switched on for relevant categories and areas, subject to demand.</p>
+        </article>
+        <article class="join-step">
+          <div class="join-n">5</div>
+          <h3>Fulfill jobs</h3>
+          <p>Accept in the app, complete the visit, update status, receive the agreed payout. If you accept, you complete.</p>
+        </article>
+      </div>
+    </div>
+    <footer class="inner-foot">
+      <span>Independent partner / vendor — not a salary role</span>
+      <span>5 / 6</span>
+    </footer>
+  </section>
+
+  <!-- PAGE 5 -->
+  <section class="sheet inner">
+    <header class="inner-bar">
+      <img src="assets/logo.png" alt="" />
+      <span>Partner prospectus · Questions · Apply</span>
+    </header>
+    <div class="inner-body">
+      <p class="kicker" style="color: var(--navy-mid);">05 — Straight answers</p>
+      <h2 class="sec">Questions we hear first</h2>
+      <p class="intro">These answers match the live partner page. They are briefing notes, not a contract.</p>
+
+      <div class="faq">
+        <article>
+          <h3>Is there a fee to join?</h3>
+          <p>No. There is no upfront application or listing fee. You bring your own tools. Earnings come from fulfilling assigned jobs under agreed payout terms.</p>
+        </article>
+        <article>
+          <h3>Am I an employee?</h3>
+          <p>No. You join as an independent partner, vendor, or specialist — not on a salary. Panun Kaergar runs the customer experience; you fulfill jobs to the agreed standards.</p>
+        </article>
+        <article>
+          <h3>Do I find my own customers?</h3>
+          <p>No. We generate demand and allocate relevant jobs. Do not chase Panun Kaergar households for private work. Those customers booked the company.</p>
+        </article>
+        <article>
+          <h3>Who sets the price?</h3>
+          <p>We set the customer price. You see your payout before you accept. Do not quote, discount, or collect a separate amount at the door.</p>
+        </article>
+        <article>
+          <h3>How do I get paid?</h3>
+          <p>We collect from the customer and settle your agreed payout. Settlements currently run on daily and weekly cycles. Track jobs and payouts in the Partner app.</p>
+        </article>
+        <article>
+          <h3>Must I work full-time?</h3>
+          <p>No. You are not required to work full-time. Once you accept a Panun Kaergar job, you complete that visit — on time, to standard, with status updated.</p>
+        </article>
+        <article>
+          <h3>What if I cannot complete a job I accepted?</h3>
+          <p>Tell us immediately via the app, call, or WhatsApp. Do not leave the customer without notice. Repeated no-shows affect partner standing.</p>
+        </article>
+        <article>
+          <h3>What if a customer complains?</h3>
+          <p>They contact Panun Kaergar, not you privately. We investigate under policy. You may be asked for details or to return if a rework is required.</p>
+        </article>
+      </div>
+
+      <div class="apply-row">
+        <div class="apply-box">
+          <div>
+            <p class="kicker gold">Next step</p>
+            <h3>How to apply this week</h3>
+            <ol>
+              <li>Open panunkaergar.com/become-a-partner or the Partner app.</li>
+              <li>Give name, phone, service category, areas served, years of experience, and a short description of the work you do.</li>
+              <li>Or call / WhatsApp +91 8899 181 555 and say you want to join as a service partner.</li>
+              <li>Keep your ID and trade details ready for verification.</li>
+            </ol>
+          </div>
+          <div class="qr">
+            <img src="assets/apply-qr.png" alt="QR code to apply" />
+            <span>Scan to apply</span>
+          </div>
+        </div>
+        <div class="contact-box">
+          <h3>Talk to the team</h3>
+          <p><strong>Phone / WhatsApp</strong><br />+91 8899 181 555</p>
+          <p><strong>Email</strong><br />contact@panunkaergar.com</p>
+          <p><strong>Office</strong><br />59, Main Road, Jawahar Nagar<br />Srinagar, J&amp;K 190008</p>
+          <p><strong>Hours</strong><br />Office Mon–Sat 10:00–18:00<br />Call support 10:00–22:00</p>
+        </div>
+      </div>
+    </div>
+    <footer class="inner-foot legal-foot">
+      <span>Not a contract or employment offer. Activation, payout, and job volume follow verification and the partner agreement. Demand varies. © Panun Kaergar Private Limited · panunkaergar.com</span>
+      <span>6 / 6</span>
+    </footer>
+  </section>
+
+</body>
+</html>
